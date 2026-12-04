@@ -32,22 +32,7 @@ const nextConfig = {
       {
         source: '/:path*',
         headers: securityHeaders
-      },
-      {
-        source: '/LVMHPrize/:path*',
-        headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow, noarchive' }]
-      },
-      {
-        source: '/LVMHPrize',
-        headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow, noarchive' }]
       }
-    ];
-  },
-  async rewrites() {
-    return [
-      // Static LVMH Prize 2027 prep board lives in public/LVMHPrize/
-      { source: '/LVMHPrize', destination: '/LVMHPrize/index.html' },
-      { source: '/lvmhprize', destination: '/LVMHPrize/index.html' }
     ];
   }
 };
